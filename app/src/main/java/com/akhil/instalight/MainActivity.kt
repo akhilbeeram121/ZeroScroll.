@@ -183,7 +183,7 @@ private fun SocialLiteRoot(
         Scaffold(
             topBar = {
                 TopAppBar(
-                    title = { Text("SocialLite Setup", fontWeight = FontWeight.Bold) }
+                    title = { Text("ZeroScroll. Setup", fontWeight = FontWeight.Bold) }
                 )
             }
         ) { innerPadding ->
@@ -204,7 +204,7 @@ private fun SocialLiteRoot(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("SocialLite", fontWeight = FontWeight.Bold) },
+                title = { Text("ZeroScroll.", fontWeight = FontWeight.Bold) },
                 actions = {
                     IconButton(onClick = { showOnboarding = true }) {
                         Icon(

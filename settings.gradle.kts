@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SocialLite"
+rootProject.name = "ZeroScroll."
 include(":app")

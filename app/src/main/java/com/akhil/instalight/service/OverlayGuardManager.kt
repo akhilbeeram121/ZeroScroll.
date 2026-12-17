@@ -77,7 +77,7 @@ class OverlayGuardManager(private val context: Context) {
         }
 
         val title = TextView(context).apply {
-            text = "SocialLite Restricted Mode"
+            text = "ZeroScroll. Restricted Mode"
             setTextColor(Color.parseColor("#FF2DD4BF"))
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
             setTypeface(typeface, android.graphics.Typeface.BOLD)

@@ -131,13 +131,13 @@ object PermissionChecker {
         val brand = Build.MANUFACTURER.lowercase()
         return when {
             brand.contains("xiaomi") || brand.contains("redmi") || brand.contains("poco") ->
-                "MIUI/HyperOS: Open App Info -> Battery saver -> No restrictions, enable Autostart, and lock SocialLite in Recents."
+                "MIUI/HyperOS: Open App Info -> Battery saver -> No restrictions, enable Autostart, and lock ZeroScroll. in Recents."
             brand.contains("oneplus") || brand.contains("oppo") || brand.contains("realme") ->
-                "Realme UI/ColorOS/OxygenOS: Enable Allow Background Activity in App Info -> Battery usage, and lock SocialLite in Recents."
+                "Realme UI/ColorOS/OxygenOS: Enable Allow Background Activity in App Info -> Battery usage, and lock ZeroScroll. in Recents."
             brand.contains("samsung") ->
-                "One UI: Set Battery to Unrestricted in App Info, and ensure SocialLite is not in Sleeping or Deep Sleeping apps."
+                "One UI: Set Battery to Unrestricted in App Info, and ensure ZeroScroll. is not in Sleeping or Deep Sleeping apps."
             brand.contains("vivo") || brand.contains("iqoo") ->
-                "Funtouch/OriginOS: Allow High Background Power Consumption and lock SocialLite in Recents."
+                "Funtouch/OriginOS: Allow High Background Power Consumption and lock ZeroScroll. in Recents."
             else ->
                 "Disable battery optimization so Android does not kill the Accessibility Guard during long focus timers."
         }

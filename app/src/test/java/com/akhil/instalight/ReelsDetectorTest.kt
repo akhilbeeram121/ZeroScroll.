@@ -137,8 +137,8 @@ class ReelsDetectorTest {
             screenWidth = screenW,
             screenHeight = screenH,
             nodes = listOf(
-                UiNodeSnapshot("android.widget.TextView", "SocialLite Guard", null, false, false, 40, 150, 600, 220),
-                UiNodeSnapshot("android.widget.Switch", "Use SocialLite Guard", null, false, false, 40, 300, 1000, 400),
+                UiNodeSnapshot("android.widget.TextView", "ZeroScroll. Guard", null, false, false, 40, 150, 600, 220),
+                UiNodeSnapshot("android.widget.Switch", "Use ZeroScroll. Guard", null, false, false, 40, 300, 1000, 400),
                 UiNodeSnapshot("android.widget.TextView", "Accessibility", null, false, false, 40, 80, 400, 130)
             )
         )

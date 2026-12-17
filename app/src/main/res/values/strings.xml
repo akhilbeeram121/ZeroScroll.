@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SocialLite</string>
-    <string name="accessibility_service_label">SocialLite Guard</string>
-    <string name="accessibility_service_description">Blocks YouTube Shorts and Instagram Reels feeds while Restricted Mode is locked, and prevents endless vertical scrolling on shared links. Runs 100% offline with zero network permissions.</string>
+    <string name="app_name">ZeroScroll.</string>
+    <string name="accessibility_service_label">ZeroScroll. Guard</string>
+    <string name="accessibility_service_description">Blocks YouTube Shorts and Instagram Reels feeds while Restricted Mode is locked, and prevents endless vertical scrolling on opened Reels and shared links. Runs 100% offline with zero network permissions.</string>
 </resources>

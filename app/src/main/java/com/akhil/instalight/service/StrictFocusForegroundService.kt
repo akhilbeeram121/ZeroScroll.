@@ -116,7 +116,7 @@ class StrictFocusForegroundService : Service() {
 
         val builder = NotificationCompat.Builder(this, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_launcher_foreground)
-            .setContentTitle("SocialLite Restricted Mode")
+            .setContentTitle("ZeroScroll. Restricted Mode")
             .setContentText("YouTube Shorts & Instagram Reels locked")
             .setContentIntent(pendingIntent)
             .setOngoing(true)

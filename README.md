@@ -1,12 +1,12 @@
-# SocialLite — Local-First YouTube Shorts & Instagram Reels Blocker
+# ZeroScroll. — Local-First YouTube Shorts & Instagram Reels Blocker
 
-**SocialLite** (`com.akhil.instalight`) is a 100% offline, on-device Android digital wellbeing app that blocks **YouTube Shorts** and **Instagram Reels / short-form video loops** under a strict **single-mode Restricted Timer**, while keeping useful features (Instagram Home feed, DMs, Stories, and regular long-form YouTube videos) usable.
+**ZeroScroll.** (`com.akhil.instalight`) is a 100% offline, on-device Android digital wellbeing app that blocks **YouTube Shorts** and **Instagram Reels / short-form video loops** under a strict **single-mode Restricted Timer**, while keeping useful features (Instagram Home feed, DMs, Stories, and regular long-form YouTube videos) usable.
 
 ---
 
 ## Exact Purpose & Behavior
 
-Unlike standard app blockers that lock the entire Instagram or YouTube app, SocialLite enforces granular rules directly on your phone via Android's Accessibility API:
+Unlike standard app blockers that lock the entire Instagram or YouTube app, **ZeroScroll.** enforces granular rules directly on your phone via Android's Accessibility API:
 
 - **Single-Mode Restricted Lock**:
   - When no timer is running (**Standby / Unlocked**), you choose your rules and lock duration (`15m`–`24h` or custom).
@@ -15,7 +15,7 @@ Unlike standard app blockers that lock the entire Instagram or YouTube app, Soci
 - **Instagram (`com.instagram.android`)**:
   - **Home Screen Feed**: Scrolling your Home feed (even past inline Reel cards) remains **100% allowed**.
   - **Reels Tab & Explore -> Reel**: Blocked immediately (`GLOBAL_ACTION_BACK`).
-  - **Any Opened Reel (DM message, URL link, notification, Home tap, or Profile)**: Plays **only that single Reel** (when *Allow Single Opened Reel / Shared Link* is enabled). The moment you **swipe up or swipe down** (or it auto-advances to another Reel), SocialLite automatically hits **Back** (`GLOBAL_ACTION_BACK`) and blocks further Reels until you exit the viewer.
+  - **Any Opened Reel (DM message, URL link, notification, Home tap, or Profile)**: Plays **only that single Reel** (when *Allow Single Opened Reel / Shared Link* is enabled). The moment you **swipe up or swipe down** (or it auto-advances to another Reel), **ZeroScroll.** automatically hits **Back** (`GLOBAL_ACTION_BACK`) and blocks further Reels until you exit the viewer.
 - **YouTube (`com.google.android.youtube`)**:
   - **Regular Videos (`watch?v=`), Home, Subscriptions & Search**: Remain fully playable.
   - **Shorts Tab & Shorts Feeds**: Blocked immediately (`GLOBAL_ACTION_BACK`).
@@ -45,12 +45,12 @@ On **Android 13, 14, and 15+**, if you install an APK sent via **WhatsApp, Teleg
 An app **cannot** bypass this Android OS protection programmatically—the user must approve it once in App Info (**takes 10 seconds**):
 
 1. Install the `.apk` on your phone.
-2. Open **SocialLite**.
-3. On the **Permission Health Check** screen, tap **Open Accessibility** once and tap **SocialLite Guard** so Android triggers/registers the restricted prompt (if not already shown).
-4. Return to **SocialLite** and tap **Open App Info** (or open **Phone Settings -> Apps -> SocialLite**).
+2. Open **ZeroScroll.**.
+3. On the **Permission Health Check** screen, tap **Open Accessibility** once and tap **ZeroScroll. Guard** so Android triggers/registers the restricted prompt (if not already shown).
+4. Return to **ZeroScroll.** and tap **Open App Info** (or open **Phone Settings -> Apps -> ZeroScroll.**).
 5. Tap the **⋮ (three dots)** menu in the **top-right corner** -> tap **Allow restricted settings** -> confirm with fingerprint/PIN.
-   - *(On some Realme UI / ColorOS / Xiaomi HyperOS / OnePlus phones, the `⋮` menu only appears after you try tapping **SocialLite Guard** in Accessibility once!)*
-6. Go back to **Settings -> Accessibility -> Downloaded apps -> SocialLite Guard** and toggle it **ON**.
+   - *(On some Realme UI / ColorOS / Xiaomi HyperOS / OnePlus phones, the `⋮` menu only appears after you try tapping **ZeroScroll. Guard** in Accessibility once!)*
+6. Go back to **Settings -> Accessibility -> Downloaded apps -> ZeroScroll. Guard** and toggle it **ON**.
 
 > **Tip:** Installing directly via **ADB (`adb install`)** or **Android Studio** automatically skips the "Restricted setting" lock completely!
 
@@ -114,15 +114,15 @@ On **Android 11+**:
 
 To prevent OEM battery savers from stopping the Accessibility Guard or timer notification during long focus locks:
 
-1. **Permission Health Check** (inside SocialLite):
-   - **Accessibility Guard**: Enable **SocialLite Guard** (use **Open App Info -> ⋮ -> Allow restricted settings** if grayed out).
+1. **Permission Health Check** (inside **ZeroScroll.**):
+   - **Accessibility Guard**: Enable **ZeroScroll. Guard** (use **Open App Info -> ⋮ -> Allow restricted settings** if grayed out).
    - **Battery Optimization**: Set to **Unrestricted** / **No restrictions**.
    - **Notifications** (Android 13+): Allow notifications so the live countdown stays visible.
 2. **OEM-Specific Recommendations**:
-   - **Realme UI / OPPO ColorOS / OnePlus OxygenOS**: *App Info -> Battery usage -> Allow background activity*, and **Lock** SocialLite in your **Recents** view (`⋮ -> Lock`).
-   - **Xiaomi MIUI / HyperOS**: *App Info -> Battery saver -> No restrictions*, enable **Autostart**, and lock SocialLite in Recents.
-   - **Samsung One UI**: *App Info -> Battery -> Unrestricted*, and ensure SocialLite is not in *Sleeping* or *Deep sleeping apps*.
-   - **Vivo Funtouch / OriginOS**: Allow *High background power consumption* and lock SocialLite in Recents.
+   - **Realme UI / OPPO ColorOS / OnePlus OxygenOS**: *App Info -> Battery usage -> Allow background activity*, and **Lock** **ZeroScroll.** in your **Recents** view (`⋮ -> Lock`).
+   - **Xiaomi MIUI / HyperOS**: *App Info -> Battery saver -> No restrictions*, enable **Autostart**, and lock **ZeroScroll.** in Recents.
+   - **Samsung One UI**: *App Info -> Battery -> Unrestricted*, and ensure **ZeroScroll.** is not in *Sleeping* or *Deep sleeping apps*.
+   - **Vivo Funtouch / OriginOS**: Allow *High background power consumption* and lock **ZeroScroll.** in Recents.
 
 ---
 

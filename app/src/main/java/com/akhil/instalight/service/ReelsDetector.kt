@@ -398,13 +398,14 @@ object ReelsDetector {
 
         for (node in snapshot.nodes) {
             val combined = "${node.text.orEmpty()} ${node.contentDesc.orEmpty()}".lowercase()
-            if (combined.contains("sociallite") || combined.contains("com.akhil.instalight")) {
+            if (combined.contains("zeroscroll") || combined.contains("sociallite") || combined.contains("com.akhil.instalight")) {
                 mentionsApp = true
             }
             if (combined.contains("accessibility") ||
                 combined.contains("force stop") ||
                 combined.contains("uninstall") ||
                 combined.contains("app info") ||
+                combined.contains("use zeroscroll") ||
                 combined.contains("use sociallite")
             ) {
                 mentionsSensitiveSection = true

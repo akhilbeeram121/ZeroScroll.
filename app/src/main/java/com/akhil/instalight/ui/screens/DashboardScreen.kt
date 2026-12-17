@@ -293,7 +293,7 @@ fun DashboardScreen(
                 HorizontalDivider()
                 RuleToggleRow(
                     title = "Settings Guard Reminder",
-                    subtitle = "Shows a focus reminder if you open SocialLite's Accessibility or App Info page",
+                    subtitle = "Shows a focus reminder if you open ZeroScroll.'s Accessibility or App Info page",
                     checked = state.config.settingsGuardReminder,
                     enabled = !state.isLocked,
                     onCheckedChange = onToggleSettingsGuard
@@ -312,7 +312,7 @@ fun DashboardScreen(
             title = { Text("Start Restricted Mode?") },
             text = {
                 Text(
-                    "SocialLite will lock YouTube Shorts and Instagram Reels for $durationText.\n\n" +
+                    "ZeroScroll. will lock YouTube Shorts and Instagram Reels for $durationText.\n\n" +
                         "You will NOT be able to pause, cancel, or unlock these rules until the timer reaches 00:00:00."
                 )
             },
@@ -459,7 +459,7 @@ private fun PermissionWarningCard(
                 if (!batteryIgnored) add("Battery Optimization Exemption")
             }.joinToString(" & ")
             Text(
-                text = "Enable $missing so SocialLite can reliably block Shorts and Reels.",
+                text = "Enable $missing so ZeroScroll. can reliably block Shorts and Reels.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSecondaryContainer
             )

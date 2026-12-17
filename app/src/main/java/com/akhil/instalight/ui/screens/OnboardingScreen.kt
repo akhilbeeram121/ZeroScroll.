@@ -61,7 +61,7 @@ fun OnboardingScreen(
             fontWeight = FontWeight.Bold
         )
         Text(
-            text = "SocialLite runs 100% locally on your phone with zero internet access. Grant the core permissions below so YouTube Shorts and Instagram Reels blocking works reliably.",
+            text = "ZeroScroll. runs 100% locally on your phone with zero internet access. Grant the core permissions below so YouTube Shorts and Instagram Reels blocking works reliably.",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
@@ -112,7 +112,7 @@ fun OnboardingScreen(
                     fontWeight = FontWeight.SemiBold
                 )
                 Text(
-                    text = "Set SocialLite to open supported Instagram Reel & YouTube Shorts links by default, or simply use Android's Share -> SocialLite option.",
+                    text = "Set ZeroScroll. to open supported Instagram Reel & YouTube Shorts links by default, or simply use Android's Share -> ZeroScroll. option.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

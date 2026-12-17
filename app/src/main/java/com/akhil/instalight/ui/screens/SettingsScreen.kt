@@ -143,7 +143,7 @@ fun SettingsScreen(
         }
 
         Text(
-            text = "SocialLite v${BuildConfig.VERSION_NAME} • Single-Mode Restricted Enforcement",
+            text = "ZeroScroll. v${BuildConfig.VERSION_NAME} • Single-Mode Restricted Enforcement",
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )

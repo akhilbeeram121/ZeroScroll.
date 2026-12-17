@@ -109,7 +109,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         _uiState.update { it.copy(permissions = health) }
         if (!health.accessibilityEnabled) {
             _uiState.update {
-                it.copy(statusBannerMessage = "Enable SocialLite Accessibility Guard first before locking Restricted Mode.")
+                it.copy(statusBannerMessage = "Enable ZeroScroll. Accessibility Guard first before locking Restricted Mode.")
             }
             return false
         }
